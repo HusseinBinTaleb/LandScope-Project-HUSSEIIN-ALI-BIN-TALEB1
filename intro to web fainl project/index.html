@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land Sales - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <!-- Notification Container -->
+    <div id="notification-container"></div>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Welcome</a></li>
+            <li><a href="lands.html"><i class="fas fa-map"></i> Lands</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="dashboard.html" id="dashboard-link" style="display: none;"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+            <li id="logout" style="display: none;"><a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+    </nav>
+    <main>
+        <!-- Login/Register Section at Top -->
+        <section class="auth-section">
+            <div class="auth-container">
+                <!-- Login Form (Default) -->
+                <div id="login-section" class="auth-form active">
+                    <h2><i class="fas fa-sign-in-alt"></i> Login to Your Account</h2>
+                    <form id="login-form">
+                        <label for="username">Email:</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your email" required>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                        <button type="submit"><i class="fas fa-sign-in-alt"></i> Login</button>
+                    </form>
+                    <p id="login-message"></p>
+                    <div class="toggle-section">
+                        <p>Don't have an account? 
+                            <button type="button" id="show-register" class="toggle-btn">
+                                <i class="fas fa-user-plus"></i> Create Account
+                            </button>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Register Form (Hidden by default) -->
+                <div id="register-section" class="auth-form">
+                    <h2><i class="fas fa-user-plus"></i> Create New Account</h2>
+                    <form id="register-form">
+                        <label for="reg-email">Email:</label>
+                        <input type="email" id="reg-email" name="reg-email" placeholder="Enter your email" required>
+                        <label for="reg-password">Password:</label>
+                        <input type="password" id="reg-password" name="reg-password" placeholder="Minimum 6 characters" required>
+                        <label for="confirm-password">Confirm Password:</label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+                        <button type="submit"><i class="fas fa-user-plus"></i> Register</button>
+                    </form>
+                    <p id="register-message"></p>
+                    <div class="toggle-section">
+                        <p>Already have an account? 
+                            <button type="button" id="show-login" class="toggle-btn">
+                                <i class="fas fa-sign-in-alt"></i> Login Here
+                            </button>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Information Section at Bottom -->
+        <div class="content-bottom">
+            <section class="company-info">
+                <h2><i class="fas fa-building"></i> Explore LandScope</h2>
+                <p class="intro-text">LandScope is your gateway to premium real estate opportunities. Find lands for residential, commercial, or industrial projects with ease and transparency across Saudi Arabia's major cities.</p>
+                
+                <div class="features">
+                    <div class="feature-card">
+                        <i class="fas fa-globe"></i>
+                        <h3>Prime Locations</h3>
+                        <p>Lands in top cities including Riyadh, Jeddah, Dammam, Mecca, and Medina with high investment potential.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Trusted Platform</h3>
+                        <p>Secure and transparent transactions with comprehensive user management and booking system.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-headset"></i>
+                        <h3>24/7 Support</h3>
+                        <p>Contact us anytime for inquiries about land purchases, investments, or technical support.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Interactive Maps</h3>
+                        <p>Explore land locations with integrated Google Maps for all major Saudi cities.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-filter"></i>
+                        <h3>Advanced Search</h3>
+                        <p>Filter and sort lands by price, location, type, and area size for easy property discovery.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Secure Booking</h3>
+                        <p>Safe and reliable land booking system with user authentication and purchase tracking.</p>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <h3><i class="fas fa-chart-line"></i> Platform Statistics</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <i class="fas fa-map"></i>
+                            <span class="stat-number">11</span>
+                            <span class="stat-label">Available Lands</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-city"></i>
+                            <span class="stat-number">5</span>
+                            <span class="stat-label">Major Cities</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-home"></i>
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Property Types</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span class="stat-number">100K+</span>
+                            <span class="stat-label">Starting Price</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions for Logged Users -->
+                <div id="quick-actions" class="quick-actions" style="display: none;">
+                    <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+                    <div class="actions-grid">
+                        <a href="lands.html" class="action-btn">
+                            <i class="fas fa-map"></i>
+                            <span>Browse Lands</span>
+                        </a>
+                        <a href="dashboard.html" class="action-btn">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>My Dashboard</span>
+                        </a>
+                        <a href="contact.html" class="action-btn">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact Us</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

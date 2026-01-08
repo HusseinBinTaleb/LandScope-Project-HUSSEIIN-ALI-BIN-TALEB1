@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land Sales - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Welcome</a></li>
+            <li><a href="lands.html"><i class="fas fa-map"></i> Lands</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+            <li id="logout" style="display: none;"><a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2><i class="fas fa-envelope"></i> Contact Us</h2>
+            <div class="contact-info">
+                <h3><i class="fas fa-info-circle"></i> Get in Touch</h3>
+                <p>Have questions about our land listings? Want to schedule a visit? Our team is here to help you find the perfect property for your investment needs.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span><strong>Phone:</strong> +966-11-123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span><strong>Email:</strong> info@landscope.sa</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span><strong>Address:</strong> King Fahd Road, Riyadh, Saudi Arabia</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span><strong>Business Hours:</strong> Sun-Thu: 9:00 AM - 6:00 PM</span>
+                    </div>
+                </div>
+            </div>
+            
+            <h3><i class="fas fa-paper-plane"></i> Send Us an Inquiry</h3>
+            <form id="contact-form">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                
+                <label for="phone">Phone Number (Optional):</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" pattern="[0-9]{10}">
+                
+                <label for="land-type">Interested Land Type:</label>
+                <select id="land-type" name="land-type" required>
+                    <option value="">Select land type</option>
+                    <option value="residential">Residential</option>
+                    <option value="commercial">Commercial</option>
+                    <option value="industrial">Industrial</option>
+                    <option value="mixed">Mixed Use</option>
+                </select>
+                
+                <label for="budget">Budget Range (SAR):</label>
+                <select id="budget" name="budget">
+                    <option value="">Select budget range</option>
+                    <option value="100k-200k">100,000 - 200,000</option>
+                    <option value="200k-300k">200,000 - 300,000</option>
+                    <option value="300k-400k">300,000 - 400,000</option>
+                    <option value="400k+">400,000+</option>
+                </select>
+                
+                <label for="city">Preferred City:</label>
+                <select id="city" name="city">
+                    <option value="">Select preferred city</option>
+                    <option value="riyadh">Riyadh</option>
+                    <option value="jeddah">Jeddah</option>
+                    <option value="dammam">Dammam</option>
+                    <option value="mecca">Mecca</option>
+                    <option value="medina">Medina</option>
+                </select>
+                
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" placeholder="Tell us about your land requirements, questions, or any specific needs..." required></textarea>
+                
+                <button type="submit"><i class="fas fa-paper-plane"></i> Submit Inquiry</button>
+            </form>
+            <p id="form-message"></p>
+        </section>
+        
+        <section class="faq-section">
+            <h2><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h4>How do I book a land?</h4>
+                    <p>First, create an account and log in. Then browse our land listings and click the "Book" button on your preferred land.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What documents do I need?</h4>
+                    <p>You'll need valid ID, proof of income, and initial payment documentation. Our team will guide you through the process.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can I visit the land before purchasing?</h4>
+                    <p>Absolutely! We encourage site visits. Contact us to schedule an appointment with our field representatives.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What payment methods do you accept?</h4>
+                    <p>We accept bank transfers, certified checks, and financing options through our partner banks.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
